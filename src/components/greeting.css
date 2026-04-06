@@ -1,0 +1,19 @@
+.greetings-container {
+    background-color: #0b0404;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 20px auto;
+}
+.greeting-text {
+    color: #b81a1a;
+    font-family: 'Arial', sans-serif;
+    font-size: 24px;
+}
+
+.greeting-subtext {
+    color: #b81a1a;
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    margin-top: 10px;
+}
