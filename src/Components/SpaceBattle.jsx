@@ -4,7 +4,7 @@ import BattleHeader from "./BattleHeader";
 import HealthDisplay from "./HealthDisplay";
 import BattleMessage from "./BattleMessage";
 import BattleControls from "./BattleControls";
-import "./SpaceBattle.css";
+
 
 function getRandomDamage(min, max) {
   return Math.floor(Math.random() * (max - min + 1)) + min;
