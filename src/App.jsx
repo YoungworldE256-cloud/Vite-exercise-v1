@@ -1,12 +1,7 @@
-import Greeting from "./components/greeting";
+import SpaceBattle from "./Components/SpaceBattle";
 
 function App() {
-  return (
-    <div className="App">
-      <Greeting name="Maurice" message="Welcome To My Vite - React Exercise!"/>
-      <Greeting name="World" message="This is a simple React application built with Vite."/>
-    </div>
-  );
+  return <SpaceBattle />;
 }
 
 export default App;

@@ -1,0 +1,221 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(67, 97, 238, 0.18), transparent 35%),
+    radial-gradient(circle at bottom right, rgba(255, 0, 110, 0.16), transparent 30%),
+    linear-gradient(135deg, #050816, #0b1026 45%, #12091f);
+  color: #f8fafc;
+  min-height: 100vh;
+}
+
+.space-battle-app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.battle-card {
+  width: 100%;
+  max-width: 950px;
+  padding: 2.5rem;
+  border-radius: 24px;
+  background: rgba(10, 15, 35, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.45),
+    0 0 30px rgba(67, 97, 238, 0.12);
+  backdrop-filter: blur(10px);
+}
+
+.battle-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.battle-kicker {
+  color: #7dd3fc;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18rem;
+  margin-bottom: 0.7rem;
+}
+
+.battle-title {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-shadow: 0 0 18px rgba(125, 211, 252, 0.15);
+}
+
+.health-panel {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.health-box {
+  padding: 1.5rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.player-box {
+  box-shadow: inset 0 0 18px rgba(34, 197, 94, 0.08);
+}
+
+.enemy-box {
+  box-shadow: inset 0 0 18px rgba(239, 68, 68, 0.08);
+}
+
+.health-label {
+  font-size: 0.95rem;
+  color: #cbd5e1;
+  margin-bottom: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08rem;
+}
+
+.health-value {
+  font-size: 2.7rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.health-bar {
+  width: 100%;
+  height: 14px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.health-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.35s ease;
+}
+
+.player-fill {
+  background: linear-gradient(90deg, #22c55e, #4ade80);
+}
+
+.enemy-fill {
+  background: linear-gradient(90deg, #ef4444, #fb7185);
+}
+
+.vs-badge {
+  width: 74px;
+  height: 74px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  font-weight: 800;
+  font-size: 1.15rem;
+  background: linear-gradient(135deg, #f59e0b, #ef4444);
+  color: white;
+  box-shadow: 0 8px 28px rgba(239, 68, 68, 0.28);
+}
+
+.battle-message {
+  text-align: center;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 1.8rem;
+  padding: 1rem 1.25rem;
+  border-radius: 14px;
+}
+
+.active-message {
+  background: rgba(59, 130, 246, 0.1);
+  color: #93c5fd;
+  border: 1px solid rgba(147, 197, 253, 0.16);
+}
+
+.win-message {
+  background: rgba(34, 197, 94, 0.12);
+  color: #86efac;
+  border: 1px solid rgba(134, 239, 172, 0.16);
+}
+
+.lose-message {
+  background: rgba(239, 68, 68, 0.12);
+  color: #fca5a5;
+  border: 1px solid rgba(252, 165, 165, 0.16);
+}
+
+.draw-message {
+  background: rgba(250, 204, 21, 0.12);
+  color: #fde68a;
+  border: 1px solid rgba(253, 230, 138, 0.16);
+}
+
+.battle-controls {
+  display: flex;
+  justify-content: center;
+}
+
+.battle-btn {
+  border: none;
+  outline: none;
+  padding: 1rem 2rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.battle-btn:hover {
+  transform: translateY(-2px);
+}
+
+.battle-btn:active {
+  transform: translateY(0);
+}
+
+.fire-btn {
+  background: linear-gradient(135deg, #f97316, #ef4444);
+  color: white;
+  box-shadow: 0 10px 26px rgba(249, 115, 22, 0.3);
+}
+
+.restart-btn {
+  background: linear-gradient(135deg, #06b6d4, #3b82f6);
+  color: white;
+  box-shadow: 0 10px 26px rgba(59, 130, 246, 0.28);
+}
+
+@media (max-width: 768px) {
+  .battle-card {
+    padding: 1.5rem;
+  }
+
+  .health-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .vs-badge {
+    margin: 0 auto;
+  }
+
+  .health-value {
+    font-size: 2.2rem;
+  }
+
+  .battle-btn {
+    width: 100%;
+  }
+}
